@@ -12,7 +12,7 @@ lugar desde donde se puede observar el listado de plantillas para los informes c
 
 ![vistainforme](https://github.com/Solvosoft/organilab/assets/24575347/5619ede3-fc5d-486b-8bb5-12495cc2fb1a)
 
-el permiso View Template Inform también es está relacionado con la siguiente vista,por lo que es necesario que esté activado para que se pueda acceder a la vista:
+el permiso View Template Inform también es está relacionado con la siguiente vista (Módulo inform), por lo que es necesario que esté activado para que se pueda acceder a la vista:
 
 ![msg-1001626456924-5400](https://github.com/Solvosoft/organilab/assets/24575347/bdc1f95a-0954-49ca-8fa8-3aeaa0ea24c7)
 
